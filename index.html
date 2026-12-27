@@ -43,4 +43,21 @@ Happy New Year. I'm cheering for you, always. ♡</div><div class="signature">�
 <script>
 const target=new Date(2027,0,1,0,0,0).getTime();function updateCountdown(){const diff=target-Date.now();if(diff<=0){['days','hours','minutes','seconds'].forEach(id=>document.getElementById(id).textContent='00');document.getElementById('count-message').textContent='Happy New Year 2027! May this year be kind to you. ♡';return}const vals=[Math.floor(diff/86400000),Math.floor(diff%86400000/3600000),Math.floor(diff%3600000/60000),Math.floor(diff%60000/1000)];['days','hours','minutes','seconds'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'))}updateCountdown();setInterval(updateCountdown,1000);
 const fileInput=document.getElementById('song'),audio=document.getElementById('audio'),play=document.getElementById('play'),status=document.getElementById('music-status');let objectUrl=null;fileInput.addEventListener('change',()=>{if(objectUrl)URL.revokeObjectURL(objectUrl);const file=fileInput.files[0];if(!file){status.textContent='Choose an audio file from your device.';return}objectUrl=URL.createObjectURL(file);audio.src=objectUrl;status.textContent='Ready: '+file.name+' (only plays in this browser).';play.textContent='Play music'});play.addEventListener('click',async()=>{if(!audio.src){status.textContent='Choose a song first, using the file picker.';return}if(audio.paused){try{await audio.play();play.textContent='Pause music';status.textContent='Now playing ♫'}catch(e){status.textContent='Your browser could not play this file. Try another audio file.'}}else{audio.pause();play.textContent='Play music';status.textContent='Music paused.'}});
-</script></body></html>
+</script>
+
+<section class="music-section" style="text-align:center; padding:35px 15px;">
+  <h2>♪ wifeyy look our songgg♡</h2>
+  <p>i remember you bought the song too :)) i hope you like it</p>
+
+  <iframe
+    width="300"
+    height="170"
+    src="https://www.youtube.com/embed/XTx1CZExaAg?si=iMbt6cTjc9LXxLmy"
+    title="Your Song"
+    allow="encrypted-media; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+</section>
+
+</body>
+</html>
