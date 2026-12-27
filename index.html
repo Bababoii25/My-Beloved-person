@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff0f6">
+<title>For My Favourite Person ♡</title>
+<style>
+:root{--pink:#f7a9c4;--rose:#d96d96;--ink:#69465a;--cream:#fff9fc;--lilac:#eee5ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:Georgia,"Times New Roman",serif;background:linear-gradient(180deg,#fff3f8 0%,#fffafd 45%,#f8f2ff 100%);overflow-x:hidden}
+button,a{font:inherit}
+a{color:inherit}
+.nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;gap:18px;flex-wrap:wrap;padding:13px;background:#fff9f2d9;backdrop-filter:blur(12px);border-bottom:1px solid #f5dce7}
+.nav a{text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:70px 20px 55px;position:relative}
+.hero-inner{max-width:760px;position:relative;z-index:1}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#b47791}
+h1{font-size:clamp(48px,10vw,92px);font-weight:normal;line-height:.98;margin:20px 0;color:#bd668b}
+.script{font-style:italic}
+.hero p{font-size:18px;line-height:1.8;max-width:520px;margin:22px auto;color:#88677a}
+.pill{display:inline-block;border:1px solid #eab8cb;border-radius:99px;padding:12px 22px;text-decoration:none;background:#fff9fc;color:#a45479;transition:.2s}
+.pill:hover{transform:translateY(-2px);background:#fff}
+.sparkle{font-size:25px;color:#d88eac;animation:twinkle 2.5s infinite}
+@keyframes twinkle{50%{opacity:.35;transform:scale(.8)}}
+.float{position:absolute;opacity:.55;animation:drift 8s ease-in-out infinite}
+.float.one{left:12%;top:23%;font-size:30px}.float.two{right:13%;top:35%;font-size:24px;animation-delay:1s}.float.three{left:20%;bottom:17%;font-size:20px;animation-delay:2s}
+@keyframes drift{50%{transform:translateY(-18px) rotate(12deg)}}
+section{padding:76px 20px;scroll-margin-top:55px}
+.wrap{max-width:920px;margin:auto}
+.section-head{text-align:center;margin-bottom:34px}
+.kicker{font:11px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#bd7895}
+h2{font-size:clamp(32px,6vw,48px);font-weight:normal;color:#b75e83;margin:12px 0}
+.sub{line-height:1.7;color:#98788a;max-width:580px;margin:0 auto}
+.panel{background:#ffffffbd;border:1px solid #f2dce6;border-radius:25px;padding:clamp(22px,5vw,42px);box-shadow:0 14px 40px #d99ab51c}
+.memories{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.memory{min-height:220px;border:1px solid #f0d9e4;border-radius:20px;padding:18px;background:linear-gradient(145deg,#fff8fb,#f7efff);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.memory .symbol{font-size:34px}
+.memory h3{font-size:21px;font-weight:normal;margin:12px 0 6px;color:#ad6384}
+.memory p{font:14px/1.6 Arial,sans-serif;color:#927789;margin:0}
+.memory input{width:100%;font:12px Arial,sans-serif;color:#8d6479}
+.letter{font-size:18px;line-height:1.95;white-space:pre-line}
+.signature{font-style:italic;color:#bd668b;font-size:23px;margin-top:20px}
+.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;list-style:none;padding:0;margin:0}
+.reasons li{background:#fff7fb;border:1px solid #f3dce7;border-radius:15px;padding:16px;font:15px/1.55 Arial,sans-serif}
+.reasons li:before{content:"♡ ";color:#d77da0;font-size:18px}
+.countbox{text-align:center;background:linear-gradient(135deg,#fff1f7,#f2edff)}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:25px 0}
+.time{min-width:82px;padding:16px 12px;border-radius:17px;background:#ffffffc9;border:1px solid #f1d9e6}
+.time strong{display:block;font-size:32px;font-weight:normal;color:#b85f85}
+.time span{font:10px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#9d7b8d}
+.note{font:13px/1.6 Arial,sans-serif;color:#9c7b8d}
+.music-row{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:18px}
+input[type=file]{max-width:100%;font:13px Arial,sans-serif}
+.music-status{font:13px Arial,sans-serif;color:#98788a}
+footer{text-align:center;padding:50px 20px 65px;color:#a67c91}
+footer .heart{font-size:26px;color:#d77da0}
+@media(max-width:650px){.memories{grid-template-columns:1fr}.memory{min-height:170px}.reasons{grid-template-columns:1fr}.nav{gap:12px}.nav a{font-size:10px}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <a href="#memories">Memories</a><a href="#letter">A letter</a><a href="#reasons">Little things</a><a href="#newyear">New year</a>
+</nav>
+<header class="hero">
+  <span class="float one">♡</span><span class="float two">✧</span><span class="float three">✿</span>
+  <div class="hero-inner">
+    <div class="sparkle">✧ ˚ · .</div>
+    <div class="eyebrow">A tiny corner of the internet, made for you</div>
+    <h1>For my<br><span class="script">favourite person</span> ♡</h1>
+    <p>Distance may keep us in different places, but you still make ordinary days feel a little more special. Here's a small surprise, made just for you.</p>
+    <a class="pill" href="#memories">Come on in ♡</a>
+  </div>
+</header>
+
+<section id="memories">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Little moments, big meaning</div><h2>Our memories</h2><p class="sub">A few moments I want to keep close. Replace these notes with your own memories, dates, and photos.</p></div>
+  <div class="memories">
+   <article class="memory"><div class="symbol">☁️</div><div><h3>That one conversation</h3><p>Write about a conversation that made you smile or feel understood.</p></div></article>
+   <article class="memory"><div class="symbol">🌷</div><div><h3>A favourite day</h3><p>Add a date or a moment you wish you could relive together.</p></div></article>
+   <article class="memory"><div class="symbol">🌙</div><div><h3>Our little tradition</h3><p>Describe a joke, game, call, or tiny tradition that belongs to you two.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="letter">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">A few words from me</div><h2>A letter for you</h2></div>
+  <div class="panel">
+   <div class="letter">Hey, my favourite person,
+
+I wanted to make you something instead of just sending another message. Thank you for the laughs, the conversations, the patience, and all the little moments that made this year memorable.
+
+Even with the distance between us, I'm grateful that our paths crossed. I hope the new year brings you peaceful days, exciting opportunities, reasons to laugh, and plenty of moments that make you proud of yourself.
+
+I can't predict everything the year will bring, but I hope we keep making memories, supporting each other, and finding ways to make the distance feel a little smaller.
+
+Happy New Year. I'm cheering for you, always. ♡</div>
+   <div class="signature">— someone who's really glad to have you in their life</div>
+  </div>
+ </div>
+</section>
+
+<section id="reasons">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">The little things matter</div><h2>Reasons you're special</h2><p class="sub">Edit these to make them sound like you. The most meaningful reasons are the specific, true ones.</p></div>
+  <ul class="reasons">
+   <li>The way you can make an ordinary conversation memorable.</li>
+   <li>Your own little way of seeing the world.</li>
+   <li>The laughs we've shared, even from far away.</li>
+   <li>How you keep being yourself.</li>
+   <li>The small things you probably don't realise I notice.</li>
+   <li>All the memories we haven't made yet.</li>
+  </ul>
+ </div>
+</section>
+
+<section id="newyear">
+ <div class="wrap">
+  <div class="panel countbox">
+   <div class="kicker">A fresh chapter begins</div><h2>Counting down to 2027</h2>
+   <p class="sub">Here's to new memories, new adventures, and more reasons to smile.</p>
+   <div class="countdown" aria-live="polite">
+    <div class="time"><strong id="days">00</strong><span>Days</span></div>
+    <div class="time"><strong id="hours">00</strong><span>Hours</span></div>
+    <div class="time"><strong id="minutes">00</strong><span>Minutes</span></div>
+    <div class="time"><strong id="seconds">00</strong><span>Seconds</span></div>
+   </div>
+   <div id="count-message" class="note">Until the new year begins ♡</div>
+   <div class="music-row">
+    <label class="pill" for="song">Choose a song ♫</label>
+    <input id="song" type="file" accept="audio/*" aria-label="Choose an audio file">
+    <button class="pill" id="play" type="button">Play music</button>
+   </div>
+   <div id="music-status" class="music-status">Add an audio file from your device to play your song here. It won't be uploaded.</div>
+   <audio id="audio" loop></audio>
+  </div>
+ </div>
+</section>
+
+<footer><div class="heart">♡</div><p>Made with care, just for you.</p><small>One little website. A whole lot of memories.</small></footer>
+<script>
+const target = new Date(2027, 0, 1, 0, 0, 0).getTime();
+function updateCountdown(){
+ const now=Date.now(), diff=target-now;
+ if(diff<=0){document.getElementById('days').textContent='00';document.getElementById('hours').textContent='00';document.getElementById('minutes').textContent='00';document.getElementById('seconds').textContent='00';document.getElementById('count-message').textContent='Happy New Year 2027! May this year be kind to you. ♡';return;}
+ const vals=[Math.floor(diff/86400000),Math.floor(diff%86400000/3600000),Math.floor(diff%3600000/60000),Math.floor(diff%60000/1000)];
+ ['days','hours','minutes','seconds'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'));
+}
+updateCountdown();setInterval(updateCountdown,1000);
+const fileInput=document.getElementById('song'),audio=document.getElementById('audio'),play=document.getElementById('play'),status=document.getElementById('music-status');
+let objectUrl=null;
+fileInput.addEventListener('change',()=>{
+ if(objectUrl)URL.revokeObjectURL(objectUrl);
+ const file=fileInput.files[0];
+ if(!file){status.textContent='Choose an audio file from your device.';return;}
+ objectUrl=URL.createObjectURL(file);audio.src=objectUrl;status.textContent='Ready: '+file.name+' (only plays in this browser).';play.textContent='Play music';
+});
+play.addEventListener('click',async()=>{
+ if(!audio.src){status.textContent='Choose a song first, using the file picker.';return;}
+ if(audio.paused){try{await audio.play();play.textContent='Pause music';status.textContent='Now playing ♫';}catch(e){status.textContent='Your browser could not play this file. Try another audio file.';}}
+ else{audio.pause();play.textContent='Play music';status.textContent='Music paused.';}
+});
+</script>
+</body>
+</html>
