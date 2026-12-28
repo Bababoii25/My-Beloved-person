@@ -52,4 +52,35 @@ const fileInput=document.getElementById('song'),audio=document.getElementById('a
 </section>
 
 </body>
+  <style>
+.fh{position:fixed;bottom:-40px;pointer-events:none;z-index:9999;animation:fhUp linear forwards}
+@keyframes fhUp{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+@keyframes beat{50%{transform:scale(1.1)}}
+</style>
+
+<div id="lovePop" style="position:fixed;inset:0;z-index:10000;background:rgba(255,230,240,.95);display:flex;align-items:center;justify-content:center">
+  <button id="loveBtn" style="border:none;border-radius:30px;padding:22px 34px;font-size:22px;background:#f48fb1;color:#fff;animation:beat 1s infinite">Tap it if you love me ♥</button>
+</div>
+
+<audio id="bgSong" src="song.mp3" loop preload="auto"></audio>
+
+<script>
+document.getElementById('loveBtn').onclick=function(){
+  document.getElementById('bgSong').play().catch(function(){});
+  document.getElementById('lovePop').remove();
+};
+setInterval(function(){
+  var h=document.createElement('span');
+  h.className='fh';
+  h.textContent='♥';
+  h.style.left=Math.random()*95+'vw';
+  h.style.fontSize=14+Math.random()*22+'px';
+  h.style.color=['#f7a8c4','#d9b3ff','#ffc2a8'][Math.floor(Math.random()*3)];
+  h.style.animationDuration=5+Math.random()*4+'s';
+  document.body.appendChild(h);
+  setTimeout(function(){h.remove()},9000);
+},600);
+</script>
+
+</body>
 </html>
