@@ -81,6 +81,10 @@ setInterval(function(){
   document.body.appendChild(h);
   setTimeout(function(){h.remove()},9000);
 },600);
+<script>
+document.querySelectorAll('input[type=file],button,label,p,small,div').forEach(function(e){
+  if(e.type==='file'||/^(Choose a song|Play music|Add an audio file)/.test(e.textContent.trim())) e.style.display='none';
+});
 </script>
   </body>
 </html>
