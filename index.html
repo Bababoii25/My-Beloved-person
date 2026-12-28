@@ -60,7 +60,7 @@ const fileInput=document.getElementById('song'),audio=document.getElementById('a
 </style>
 
 <div id="lovePop" style="position:fixed;inset:0;z-index:10000;background:rgba(255,230,240,.95);display:flex;align-items:center;justify-content:center">
-  <button id="loveBtn" style="border:none;border-radius:30px;padding:22px 34px;font-size:22px;background:#f48fb1;color:#fff;animation:beat 1s infinite">Tap it if you love me ♥</button>
+ <button id="loveBtn" onclick="document.getElementById('bgSong').play();document.getElementById('lovePop').remove()" style="border:none;border-radius:30px;padding:22px 34px;font-size:22px;background:#f48fb1;color:#fff;animation:beat 1s infinite">Tap it if you love me ♥</button>
 </div>
 
 <audio id="bgSong" src="POOP%20WALL.mp3" loop preload="auto"></audio>
